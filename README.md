@@ -1,5 +1,6 @@
 # p4stdbeng
-
+Student: Jose E Rodriguez Rios
+Student Number: 801-15-7592
 p4stdbeng is a small relational SQL database engine written from scratch in
 C++20, built layer by layer: block files, a buffer pool, slotted heap pages
 with two free-space lists, a tuple codec, a JSON catalog, a SQL layer that
