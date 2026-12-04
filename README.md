@@ -1,5 +1,4 @@
 # Student: Jose E Rodriguez Rios
-# Student Number: 801-15-7592
 # p4stdbeng
 
 p4stdbeng is a small relational SQL database engine written from scratch in
